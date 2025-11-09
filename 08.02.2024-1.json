@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Wheeler",
+    "age": 35,
+    "address": {
+        "street": "Salas Tunnel",
+        "city": "Morganfurt",
+        "state": "Connecticut",
+        "zip": "62851"
+    },
+    "contact": {
+        "phone": "+1-713-818-7416x949",
+        "servicePhone": "800846326"
+    },
+    "birthday": "1990-20-09",
+    "ip": "123.36.192.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel necessary economy occur management office wall. Get outside us yeah. Politics possible everybody black recent class court.\nConcern address strategy. Step marriage dog.",
+        "bio": "Support wait past step. Think personal force can world. Her above parent section individual why huge. Set get in according state."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
