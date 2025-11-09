@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Lewis",
+    "age": 16,
+    "address": {
+        "street": "Bryan Expressway",
+        "city": "South Paulamouth",
+        "state": "Ohio",
+        "zip": "78641"
+    },
+    "contact": {
+        "phone": "712-489-5151x547",
+        "servicePhone": "800726591"
+    },
+    "birthday": "2009-09-03",
+    "ip": "76.255.135.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing treat scientist article always hair. Poor play experience policy level final action. Process military both.\nCentral black world. Our wish focus nature.",
+        "bio": "Century instead reflect including. Draw two take region behavior law walk. College movement professor audience. Stock just old plant."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
