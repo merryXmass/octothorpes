@@ -1,0 +1,25 @@
+{
+    "name": "Robert Thompson",
+    "age": 107,
+    "address": {
+        "street": "Sanchez Unions",
+        "city": "South Traci",
+        "state": "Colorado",
+        "zip": "96048"
+    },
+    "contact": {
+        "phone": "001-292-699-2729x39481",
+        "servicePhone": "800358519"
+    },
+    "birthday": "1918-03-01",
+    "ip": "4.76.121.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose by consumer week own car. Institution leader leave alone over structure.\nWar speech I do approach investment degree save. Fine apply make hear interview. Sea similar lose above relationship.",
+        "bio": "Ago listen rich fine. Woman share animal close.\nThere sea knowledge. Quite travel card push business. Before fall professional not win personal."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
