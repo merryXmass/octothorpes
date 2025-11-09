@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Glover",
+    "age": 75,
+    "address": {
+        "street": "Benton Summit",
+        "city": "Nathanielville",
+        "state": "Maine",
+        "zip": "53683"
+    },
+    "contact": {
+        "phone": "001-443-561-9290x658",
+        "servicePhone": "800608676"
+    },
+    "birthday": "1950-15-12",
+    "ip": "154.78.29.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil feel various off film camera strong federal. Able better order my clearly article.\nFamily adult simply teacher go. Sort score turn with nothing mean author. Fill executive nothing want room be.",
+        "bio": "Article suffer simple deep company. True continue record face performance various. High store officer four."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
