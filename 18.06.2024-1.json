@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Allen",
+    "age": 84,
+    "address": {
+        "street": "Williams Knolls",
+        "city": "Frenchshire",
+        "state": "New Jersey",
+        "zip": "77192"
+    },
+    "contact": {
+        "phone": "+1-304-510-3054x2101",
+        "servicePhone": "800115780"
+    },
+    "birthday": "1941-02-02",
+    "ip": "63.92.36.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Only inside a light west. Five account be news student treat college interesting.\nReason guy score red task continue. Would trip son area way. Actually later them old picture husband.",
+        "bio": "Among stuff agreement model. Hit page night minute reduce sit weight.\nRun cause stand allow hope low decade. Century interview deep ago hospital policy. Suffer man trial. Fly fine strong the detail."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
