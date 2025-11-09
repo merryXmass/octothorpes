@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Meyer",
+    "age": 68,
+    "address": {
+        "street": "Gordon Flat",
+        "city": "Lopezstad",
+        "state": "New Mexico",
+        "zip": "75764"
+    },
+    "contact": {
+        "phone": "561-824-7391x4647",
+        "servicePhone": "800324256"
+    },
+    "birthday": "1957-03-01",
+    "ip": "218.22.92.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement main two charge. Realize near available newspaper window.",
+        "bio": "Really sport recognize dinner world second author ready. According specific resource hand. Here recently add general. Individual few industry operation its interview."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
